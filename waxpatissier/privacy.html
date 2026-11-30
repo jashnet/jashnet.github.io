@@ -15,9 +15,9 @@
 <body>
 
 <h1>왁뿌쉐 개인정보처리방침</h1>
-<p class="muted">시행일: 2026년 11월 27일</p>
+<p class="muted">시행일: 2026년 12월 1일 (알림 항목 추가)</p>
 
-<p>왁뿌쉐(Wax Pâtissier, 이하 "앱")는 이용자의 개인정보를 수집하지 않습니다.</p>
+<p>왁뿌쉐(Wax Pâtissier, 이하 "앱")는 이름·연락처 같은 개인정보를 수집하지 않습니다. 알림을 받기로 하면 알림 전달용 기기 토큰이 만들어집니다(아래 "알림" 참고).</p>
 
 <h2>1. 수집하는 정보</h2>
 <p>앱 자체는 이름, 이메일, 전화번호, 위치, 사용 기록 등 개인정보를 수집하거나 개발자의 서버로 전송하지 않습니다. 회원가입과 로그인이 없고, 분석 도구를 쓰지 않습니다. 다만 아래 "광고"에 적은 대로, 보상형 광고를 볼 때 광고 제공자인 Google이 일부 정보를 처리합니다.</p>
@@ -45,6 +45,14 @@
   <li>맞춤 광고는 기기 설정(Android: 설정 › 개인정보 보호 › 광고, iOS: 설정 › 개인정보 보호 및 보안 › 추적)에서 끄거나 광고 ID를 재설정할 수 있습니다.</li>
 </ul>
 
+<h2>알림 (Firebase 클라우드 메시징)</h2>
+<ul>
+  <li>새로운 왁뿌·행사 알림은 이용자가 앱 안에서 <b>받기로 동의한 경우에만</b> 보냅니다. 기본값은 꺼짐입니다.</li>
+  <li>동의하면 Google LLC의 Firebase 클라우드 메시징(FCM)이 알림을 전달하기 위한 <b>기기 토큰</b>(앱 설치마다 만들어지는 무작위 식별자)을 만들고, 앱은 언어별 알림 주제(예: 한국어 새 왁뿌 알림)를 구독합니다. 이름·이메일 등 신원 정보는 함께 보내지 않으며, 토큰은 알림 전달에만 쓰입니다.</li>
+  <li>앱 안의 알림 설정(진열장 위 종 버튼)에서 언제든 끌 수 있습니다. 끄면 구독을 해지하고 토큰을 삭제합니다. 기기 설정에서도 알림을 끌 수 있습니다.</li>
+  <li>이번 주 목표 알림은 기기 안에서 예약되며 외부로 보내는 정보가 없습니다.</li>
+  <li>광고성 알림에는 "(광고)" 표시와 수신거부 방법을 적고, 밤 9시부터 아침 8시까지는 보내지 않습니다.</li>
+</ul>
 
 <h2>5. 아동의 개인정보</h2>
 <p>앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알고 수집하지 않습니다.</p>
@@ -58,9 +66,9 @@
 <hr>
 
 <h1>Wax Pâtissier Privacy Policy</h1>
-<p class="muted">Effective date: November 27, 2026</p>
+<p class="muted">Effective date: December 1, 2026 (notifications added)</p>
 
-<p>Wax Pâtissier ("the app") does not collect any personal information.</p>
+<p>Wax Pâtissier ("the app") does not collect personal information such as your name or contact details. If you opt in to notifications, a device token is created to deliver them (see "Notifications").</p>
 
 <h2>1. Information we collect</h2>
 <p>The app itself does not collect personal information such as your name, email, phone number, location or usage history, and sends nothing to our servers. There is no sign-up or login and no analytics tool. When you choose to watch a rewarded ad, Google processes some information as described under "Advertising" below.</p>
@@ -88,6 +96,13 @@
   <li>You can turn off personalised ads or reset your advertising ID in your device settings (Android: Settings › Privacy › Ads; iOS: Settings › Privacy &amp; Security › Tracking).</li>
 </ul>
 
+<h2>Notifications (Firebase Cloud Messaging)</h2>
+<ul>
+  <li>Notifications about new wax toys and events are sent <b>only if you opt in</b> inside the app. They are off by default.</li>
+  <li>When you opt in, Firebase Cloud Messaging (FCM) from Google LLC creates a <b>device token</b> (a random identifier for this installation) to deliver notifications, and the app subscribes to a notification topic for your language. No name, email or other identity information is sent with it, and the token is used only to deliver notifications.</li>
+  <li>You can turn notifications off at any time in the app (the bell icon above the showcases). Turning them off unsubscribes and deletes the token. You can also turn them off in your device settings.</li>
+  <li>Weekly goal reminders are scheduled on your device and send nothing off the device.</li>
+</ul>
 
 <h2>5. Children's privacy</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect their personal information.</p>
