@@ -1,0 +1,18 @@
+{
+  "latest": "1.0.6",
+  "min": "1.0.0",
+  "store": {
+    "android": "https://play.google.com/store/apps/details?id=com.waxpatissier.app",
+    "ios": ""
+  },
+  "android": {
+    "latest": "1.0.6",
+    "min": "1.0.0",
+    "url": "https://play.google.com/store/apps/details?id=com.waxpatissier.app"
+  },
+  "ios": {
+    "latest": "1.0.6",
+    "min": "1.0.0",
+    "url": ""
+  }
+}
